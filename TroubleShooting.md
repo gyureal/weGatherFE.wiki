@@ -23,5 +23,7 @@
 
 - 해결 
    - 디스패치된 thunk가 반환한 이행된 프로미스는 unwrap 프로퍼티를 가지고 있는데, 이를 사용해서 오류 처리를 할 수 있습니다. <br/>
-<img width="549" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/97624d64-1661-41cb-ada8-fa81e9c95af3">
+<img width="549" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/97624d64-1661-41cb-ada8-fa81e9c95af3"> <br/>
+<img width="429" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/9576ab89-bcfe-4291-be6e-f9790b3f0290">
+
 
