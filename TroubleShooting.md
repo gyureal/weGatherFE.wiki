@@ -13,3 +13,15 @@
 ## redux toolkit의 createReduxThunk 에러처리
 - https://velog.io/@raejoonee/createAsyncThunk
 - createReduxThunk 는 항상 성공 상태를 반환하기 때문에 에러 처리를 위해 특별한 처리가 필요했다.
+
+- 문제상황 : 항상 success를 반환 <br/>
+<img width="559" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/8cad553b-ddcf-4195-ab1c-8524ac16ff96">
+
+<img width="376" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/eddf2b64-f481-475b-878c-6b6a5e6f476e">
+
+<img width="457" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/0b38dc0f-f32d-4f12-9cce-dd758d0aadb3">
+
+- 해결 
+   - 디스패치된 thunk가 반환한 이행된 프로미스는 unwrap 프로퍼티를 가지고 있는데, 이를 사용해서 오류 처리를 할 수 있습니다. <br/>
+<img width="549" alt="image" src="https://github.com/gyureal/weGatherFE/assets/78974381/97624d64-1661-41cb-ada8-fa81e9c95af3">
+
